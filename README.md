@@ -4,7 +4,7 @@ This project is a web based REPL (Read Eval Print Loop) of the [Raytracer Challe
 
 ## Try it out. It is available online
 
-A running instance can be found online at [https://raytracer.xyz](https://raytracer.xyz).
+A running instance can be found online at [https://raytracer.westhoffswelt.de](https://raytracer.westhoffswelt.de).
 
 ## Join me while I develop the Raytracer
 
