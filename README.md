@@ -1,5 +1,8 @@
 # The Raytracer Challenge REPL
 
+> [!NOTE]
+> This project was always meant as an experiment, and I had a lot of fun building it. It still works, and the online version keeps running, so please feel free to play around with it. I am not actively maintaining it anymore, though, and its dependencies are no longer updated. It was never intended for production use, so please don't rely on it for anything important.
+
 This project is a web based REPL (Read Eval Print Loop) of the [Raytracer Challenge in Rust project](https://github.com/jakobwesthoff/the_ray_tracer_challenge_in_rust). It utilizes the Raytracer written in Rust compiled to Webassembly and provides a live editor interface to configure a scene and render it live in any modern browser.
 
 ## Try it out. It is available online
